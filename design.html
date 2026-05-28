@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Room Design</title>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav>
+    <h1>Interior Designer</h1>
+
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="design.html">Room Design</a></li>
+    </ul>
+  </nav>
+
+  <!-- DESIGN SECTION -->
+
+  <section class="design-page">
+
+    <div class="controls">
+
+  <h2>Customize Room</h2>
+
+  <!-- SEATING -->
+  <h3>🪑 Seating</h3>
+  <button onclick="addFurniture('🛋️ Sofa')">Sofa</button>
+  <button onclick="addFurniture('🪑 Chair')">Chair</button>
+  <button onclick="addFurniture('🛏️ Recliner')">Recliner</button>
+
+  <!-- BEDROOM -->
+  <h3>🛏️ Bedroom</h3>
+  <button onclick="addFurniture('🛏️ Bed')">Bed</button>
+  <button onclick="addFurniture('🛌 Double Bed')">Double Bed</button>
+  <button onclick="addFurniture('🧺 Wardrobe')">Wardrobe</button>
+
+  <!-- LIGHTING -->
+  <h3>💡 Lighting</h3>
+  <button onclick="addFurniture('💡 Lamp')">Lamp</button>
+  <button onclick="addFurniture('🕯️ Wall Light')">Wall Light</button>
+  <button onclick="addFurniture('🌟 Ceiling Light')">Ceiling Light</button>
+
+  <!-- DECOR -->
+  <h3>🎨 Decor</h3>
+  <button onclick="addFurniture('🖼️ Painting')">Painting</button>
+  <button onclick="addFurniture('🪞 Mirror')">Mirror</button>
+  <button onclick="addFurniture('🏺 Vase')">Vase</button>
+
+  <!-- ELECTRONICS -->
+  <h3>📺 Electronics</h3>
+  <button onclick="addFurniture('📺 TV')">TV</button>
+  <button onclick="addFurniture('💻 Computer')">Computer</button>
+  <button onclick="addFurniture('🎮 Gaming Setup')">Gaming Setup</button>
+
+  <!-- NATURE -->
+  <h3>🌿 Nature</h3>
+  <button onclick="addFurniture('🪴 Plant')">Plant</button>
+  <button onclick="addFurniture('🌵 Cactus')">Cactus</button>
+  <button onclick="addFurniture('🌳 Indoor Tree')">Indoor Tree</button>
+
+  <br><br>
+
+  <button onclick="changeTheme()">Change Theme</button>
+  <button onclick="resetRoom()">Reset Room</button>
+
+</div>
+
+    <div class="room" id="room">
+      <h3>Your Room Design</h3>
+    </div>
+
+  </section>
+
+  <!-- ================= NEW CONTENT START ================= -->
+
+  <!-- HOW TO USE -->
+  <section class="section light-bg">
+
+    <h2 class="section-title">How To Use Design Tool</h2>
+
+    <div class="card-container">
+
+      <div class="feature-card">
+        <h3>Select Furniture</h3>
+        <p>Click buttons to add items into room</p>
+      </div>
+
+      <div class="feature-card">
+        <h3>Change Theme</h3>
+        <p>Click theme button for different backgrounds</p>
+      </div>
+
+      <div class="feature-card">
+        <h3>Reset Anytime</h3>
+        <p>Clear room and start new design</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FURNITURE TIPS -->
+  <section class="section">
+
+    <h2 class="section-title">Furniture Placement Tips</h2>
+
+    <div class="card-container">
+
+      <div class="feature-card">
+        <h3>Sofa Position</h3>
+        <p>Place sofa in center or facing TV</p>
+      </div>
+
+      <div class="feature-card">
+        <h3>Bed Setup</h3>
+        <p>Keep bed near wall for space saving</p>
+      </div>
+
+      <div class="feature-card">
+        <h3>Table Arrangement</h3>
+        <p>Place near seating area</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- STYLE IDEAS -->
+  <section class="section light-bg">
+
+    <h2 class="section-title">Room Styling Ideas</h2>
+
+    <div class="card-container">
+
+      <div class="feature-card">
+        <h3>Minimal Style</h3>
+        <p>Simple and clean design</p>
+      </div>
+
+      <div class="feature-card">
+        <h3>Luxury Style</h3>
+        <p>Premium and elegant interiors</p>
+      </div>
+
+      <div class="feature-card">
+        <h3>Modern Style</h3>
+        <p>Neutral colors and sleek design</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- COLOR THEMES -->
+  <section class="section">
+
+    <h2 class="section-title">Popular Color Themes</h2>
+
+    <div class="card-container">
+
+      <div class="feature-card">
+        <h3>Warm Theme</h3>
+        <p>Brown, beige, cream shades</p>
+      </div>
+
+      <div class="feature-card">
+        <h3>Cool Theme</h3>
+        <p>Blue, white, grey tones</p>
+      </div>
+
+      <div class="feature-card">
+        <h3>Dark Theme</h3>
+        <p>Black and dark modern look</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- INSPIRATION -->
+  <section class="section light-bg">
+
+    <h2 class="section-title">Room Inspiration</h2>
+
+    <div class="card-container">
+
+      <div class="feature-card">
+        <h3>Bedroom Design</h3>
+        <p>Comfortable sleeping space</p>
+      </div>
+
+      <div class="feature-card">
+        <h3>Office Setup</h3>
+        <p>Productive workspace layout</p>
+      </div>
+
+      <div class="feature-card">
+        <h3>Gaming Room</h3>
+        <p>RGB lights and modern setup</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- DESIGN RULES -->
+  <section class="section">
+
+    <h2 class="section-title">Basic Design Rules</h2>
+
+    <div class="card-container">
+
+      <div class="feature-card">
+        <h3>Balance</h3>
+        <p>Distribute items evenly</p>
+      </div>
+
+      <div class="feature-card">
+        <h3>Spacing</h3>
+        <p>Keep enough walking space</p>
+      </div>
+
+      <div class="feature-card">
+        <h3>Lighting</h3>
+        <p>Proper lighting improves look</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ================= NEW CONTENT END ================= -->
+
+  <section class="section light-bg">
+    <h2 class="section-title">Interior Design Tips</h2>
+
+    <div class="card-container">
+
+      <div class="feature-card">
+        <h3>Use Light Colors</h3>
+        <p>Makes room look spacious</p>
+      </div>
+
+      <div class="feature-card">
+        <h3>Keep Proper Spacing</h3>
+        <p>Don’t overcrowd room</p>
+      </div>
+
+      <div class="feature-card">
+        <h3>Use Modern Furniture</h3>
+        <p>Improves overall design</p>
+      </div>
+
+    </div>
+    
+  </section>
+
+  <footer>
+    <p>© 2026 Virtual Interior Designer</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+
+</body>
+</html>
